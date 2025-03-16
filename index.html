@@ -23,19 +23,21 @@
     <!-- font-awsome -->
     <script src="https://kit.fontawesome.com/ad3397fc14.js" crossorigin="anonymous"></script>
 </head>
-<body class="poppins-regular">
+<body class="poppins-regular ">
   
-    <header class="w-full mx-auto">
-        <nav class=" ">
+    <header class="w-full mx-auto sticky top-0 z-1000 bg-white ">
+        <nav  id="navbar">
             <div class="navbar bg-[#C6BDBD50] border-b border-b-[#C6BDBD] px-16 py-5">
                 <div class="flex-1">
                   <a class="btn btn-ghost text-xl"><img class="w-50 " src="./B11-A6-English-Janala/assets/Group 1@3x.png" alt=""></a>
                 </div>
                 <div class="flex-none ">
-                    <button class="border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1 mr-2 font-semibold cursor-pointer"> <i class="fa-regular fa-circle-question text-sm mr-2"></i>FAQ</button>
-                    <button class="border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1  mr-2 font-semibold cursor-pointer"> 
+                    <button id="faq-btn" class=" hover:bg-[#422AD5] hover:text-white border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1 mr-2 font-semibold cursor-pointer"> <i class="fa-regular fa-circle-question text-sm mr-2 "></i>FAQ</button>
+
+                    <button class=" hover:bg-[#422AD5] hover:text-white border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1  mr-2 font-semibold cursor-pointer"> 
                         <i class="fa-brands fa-leanpub mr-2 text-sm"></i>Learn</button>
-                    <button class="border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1 font-semibold"> <i class="fa-solid fa-right-from-bracket text-sm mr-2 cursor-pointer"></i>Logout</button>
+
+                    <button class="cursor-pointer hover:bg-[#422AD5] hover:text-white border-1 border-[#422AD5] text-[#422AD5] rounded-sm px-4 py-1 font-semibold"> <i class="fa-solid fa-right-from-bracket text-sm mr-2 "></i>Logout</button>
                 </div>
               </div>
         </nav>
@@ -44,16 +46,16 @@
 
     <main class="mx-auto w-11/12">
         <!-- hero-section -->
-         <section class="flex justify-between items-center">
+         <section id="banner-section" class="flex justify-between items-center">
             <!-- text section -->
             <div>
                 <h1 class="font-bold text-5xl mb-6 "><span class="text-[#00BCFF] font-bold text-5xl">English</span> is Easy!!</h1>
                 <p class="font-semibold text-lg mb-7 text-[#4e4e4f]">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
-                <input  type="text" placeholder="Type Your Name" class="input mb-4" /> <br>
-                <input type="password" placeholder="Type Your password" class="input mb-4" />
+                <input id="input-name"  type="text" placeholder="Type Your Name" class="input mb-4" /> <br>
+                <input id="input-pass" type="password" placeholder="Type Your password" class="input mb-4" />
                 <br>
 
-                <button class="text-white bg-[#422AD5] rounded-sm px-3 py-2 font-semibold">Get started</button>
+                <button id="started-btn" class="text-white bg-[#422AD5] rounded-sm px-3 py-2 font-semibold">Get started</button>
 
             </div>
             <!-- profile-section -->
@@ -61,7 +63,7 @@
          </section>
 
          <!-- faq section -->
-          <section class="mt-48 mb-80">
+          <section id="faq-section" class="mt-48 mb-80">
             <h1 class="items-center text-center font-bold text-4xl mb-16"><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h1>
 
             <!-- accordian section -->
@@ -95,6 +97,7 @@
           </section>
 
           <script src="./script/login.js"></script>
+          <script src="./script/button.js"></script>
     </main>
 
 
