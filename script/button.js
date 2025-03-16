@@ -1,11 +1,6 @@
-//  document.getElementById('faq-btn').addEventListener('click',function(){
-    
-//     document.getElementById('faq-section').scrollIntoView({behavior:'smooth'})
 
-// })
-
-function smoothScroll(target, duration) {
-    let targetPosition = target.getBoundingClientRect().top + window.pageYOffset;
+function smoothScroll(target, duration, offset = 50) {
+    let targetPosition = target.getBoundingClientRect().top + window.pageYOffset- offset;
     let startPosition = window.pageYOffset;
     let distance = targetPosition - startPosition;
     let startTime = null;
@@ -32,10 +27,11 @@ function smoothScroll(target, duration) {
 }
 
 document.getElementById("faq-btn").addEventListener("click", function() {
-    smoothScroll(document.getElementById("faq-section"), 700);
+    smoothScroll(document.getElementById("faq-section"), 700,100);
 });
 
   
+
 
 
 
