@@ -1,6 +1,6 @@
 document.getElementById('navbar').style.display= "none";
-document.getElementById('faq-section').style.display= "none";
-document.getElementById('vocabulary-section').style.display= "none";
+document.getElementById('faq').style.display= "none";
+document.getElementById('vocabulary').style.display= "none";
 
 
 
@@ -19,8 +19,8 @@ document.getElementById('started-btn').addEventListener('click', function(event)
    
     document.getElementById('navbar').style.display= "block";
     document.getElementById('banner-section').style.display= "none";
-   document.getElementById('faq-section').style.display= "block"
-   document.getElementById('vocabulary-section').style.display= "block";
+   document.getElementById('faq').style.display= "block"
+   document.getElementById('vocabulary').style.display= "block";
        
     
     }
@@ -34,8 +34,8 @@ document.getElementById('started-btn').addEventListener('click', function(event)
         }
        
         document.getElementById('navbar').style.display= "none";
-          document.getElementById('faq-section').style.display= "none"
-          document.getElementById('vocabulary-section').style.display= "none";
+          document.getElementById('faq').style.display= "none"
+          document.getElementById('vocabulary').style.display= "none";
     }
 })
 
